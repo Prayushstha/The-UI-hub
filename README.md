@@ -1,75 +1,33 @@
-# React + TypeScript + Vite
+# The UI Hub
+A platform to share your UI designs with the world as reusable codes and also to get those codes for yourself too depending whether you choose to share or deploy the code.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The codes published on the website will be written in ReactJs + CSS.
 
-Currently, two official plugins are available:
+## Planned Features:
+1. <b>Share codes like posting pictures on social media:</b>
+- Share the code + Picture of how it looks or simply share the UI design only.
+- User can use the code/UI design by crediting the uploader. (Paid designs planned). 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+2. <b>Comments:</b>
+- Users will be able to comment under the post/code aiming to help the designer.
 
-## React Compiler
+3. <b>Fork:</b>
+- Users upon permitted by the original dev will be able to fork their code and upload their own version in side in order to help the dev and to create an active community.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+4. <b>Themes Finder:</b>
+- Users/Designers will be able to find community themes.
+- There will be a Color Picker wheel.
 
-## Expanding the ESLint configuration
+5. <b>User Profile:</b> 
+- Users will be able to create profile like in github, gain likes and followers.
+- User profiles will be resume worthy content.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Tech Stack of UI Hub:
+- ReactJs
+- Typescript
+- CSS
+- NodeJs
+- PostgreSQL
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+` Made by: Prayush Shrestha `
