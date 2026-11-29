@@ -1,5 +1,9 @@
-:root{
-    --background: #ffffff;
+body{
+  margin: 0;
+   background: var(--background-gradient);
+}
+/* :root{
+  --background: #ffffff;
   --foreground: #0a0a0a;
   --card: #fdfdfd;
   --card-foreground: #0a0a0a;
@@ -51,9 +55,10 @@
   --shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
   --tracking-normal: 0em;
   --spacing: 0.25rem;
-}
-.dark{
-   --background: #171717;
+
+} */
+:root{
+  --background: #171717;
   --foreground: #fafafa;
   --card: #0e0e0e;
   --card-foreground: #fafafa;
@@ -62,7 +67,7 @@
   --primary: #e5e5e5;
   --primary-foreground: #171717;
   --secondary: #262626;
-  --secondary-foreground: #fafafa;
+  --secondary-foreground: #d8cfcf;
   --muted: #262626;
   --muted-foreground: #a1a1a1;
   --accent: #404040;
@@ -71,6 +76,8 @@
   --destructive-foreground: #fafafa;
   --border: #262626;
   --input: #262626;
+  --button: #171717;
+  --button-hover: #2a2c2c;
   --ring: #737373;
   --chart-1: #91c5ff;
   --chart-2: #3a81f6;
@@ -103,6 +110,19 @@
   --shadow-lg: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 4px 6px -1px hsl(0 0% 0% / 0.10);
   --shadow-xl: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 8px 10px -1px hsl(0 0% 0% / 0.10);
   --shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
+    --background-gradient: linear-gradient(
+    285.796944343deg in srgb,
+    rgb(49.019607902% 49.019607902% 49.019607902%) -8.651037673%,
+    rgb(31.187915802% 31.187915802% 31.187915802%) -0.367934117%,
+    rgb(29.046776891% 29.046776891% 29.046776891%) 7.325186645%,
+    rgb(23.087340593% 23.087340593% 23.087340593%) 18.009978652%,
+    rgb(22.803363204% 22.803363204% 22.803363204%) 26.875967188%,
+    rgb(19.672337174% 19.672337174% 19.672337174%) 31.815366331%,
+    rgb(16.374635696% 16.374635696% 16.374635696%) 39.770230529%,
+    rgb(15.443259478% 15.443259478% 15.443259478%) 46.032650024%,
+    rgb(12.906885147% 12.906885147% 12.906885147%) 53.953619085%,
+    rgb(9.019608051% 9.019608051% 9.019608051%) 92.242803025%
+  );
 }
 
 @theme inline {
